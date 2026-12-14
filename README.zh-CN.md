@@ -2,7 +2,7 @@
 
 在 Windows 上刚打开 Obsidian 就按下 **Ctrl+T** 或 **Ctrl+P**，插件会等上次的标签页恢复好，再执行你刚才的操作。
 
-[English](./README.md) · [下载最新版](https://github.com/nkyeah/obsidian-startup-hotkey-fix/releases/latest) · [反馈问题](https://github.com/nkyeah/obsidian-startup-hotkey-fix/issues)
+[添加到 Obsidian](https://community.obsidian.md/plugins/startup-hotkey-fix) · [English](./README.md) · [下载最新版](https://github.com/nkyeah/obsidian-startup-hotkey-fix/releases/latest) · [反馈问题](https://github.com/nkyeah/obsidian-startup-hotkey-fix/issues)
 
 ## 适用场景
 
@@ -18,6 +18,10 @@ Obsidian 1.15.1 会在工作区加载完成前显示窗口。我们在关闭全�
 ## 安装
 
 适用于 **Windows 版 Obsidian 1.15.1 及以上版本**。
+
+打开[社区插件市场页面](https://community.obsidian.md/plugins/startup-hotkey-fix)，点击 **Add to Obsidian**，或在「设置 → 第三方插件 → 浏览」里搜索 **Startup Hotkey Fix**。安装并启用后，重新打开仓库即可使用，无需设置。
+
+### 手动安装
 
 1. 从[最新版本](https://github.com/nkyeah/obsidian-startup-hotkey-fix/releases/latest)下载 `main.js` 和 `manifest.json`。
 2. 将两个文件放到笔记库内的 `.obsidian/plugins/startup-hotkey-fix/` 文件夹中。

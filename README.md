@@ -2,7 +2,7 @@
 
 Press **Ctrl+T** or **Ctrl+P** while Obsidian is still opening on Windows. Once your saved tabs are back, the plugin opens the new tab or command palette you asked for.
 
-[中文说明](./README.zh-CN.md) · [Download](https://github.com/nkyeah/obsidian-startup-hotkey-fix/releases/latest) · [Report a problem](https://github.com/nkyeah/obsidian-startup-hotkey-fix/issues)
+[Add to Obsidian](https://community.obsidian.md/plugins/startup-hotkey-fix) · [中文说明](./README.zh-CN.md) · [Download](https://github.com/nkyeah/obsidian-startup-hotkey-fix/releases/latest) · [Report a problem](https://github.com/nkyeah/obsidian-startup-hotkey-fix/issues)
 
 ## When it helps
 
@@ -18,6 +18,10 @@ In Obsidian 1.15.1, the window can appear before the workspace is ready. In a Wi
 ## Install
 
 Requires **Windows** and **Obsidian 1.15.1 or newer**. This is an independent community plugin.
+
+Open [Startup Hotkey Fix in the community directory](https://community.obsidian.md/plugins/startup-hotkey-fix) and select **Add to Obsidian**, or search for **Startup Hotkey Fix** under **Settings → Community plugins → Browse**. Install and enable the plugin, then reopen your vault. There are no settings to configure.
+
+### Manual installation
 
 1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/nkyeah/obsidian-startup-hotkey-fix/releases/latest).
 2. Put both files in `.obsidian/plugins/startup-hotkey-fix/` inside your vault.
