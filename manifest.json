@@ -1,0 +1,10 @@
+{
+  "id": "startup-hotkey-fix",
+  "name": "Startup Hotkey Fix",
+  "version": "1.0.0",
+  "minAppVersion": "1.15.1",
+  "description": "Queue Ctrl+T and Ctrl+P on Windows while the workspace loads, then open a new tab or the command palette when it is ready.",
+  "author": "nkyeah",
+  "authorUrl": "https://github.com/nkyeah",
+  "isDesktopOnly": true
+}
